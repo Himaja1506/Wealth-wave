@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="min-h-screen flex flex-col items-center justify-center bg-gradient-to-b from-blue-50 to-white">
+    <!-- Hero Section -->
+    <div class="text-center space-y-8 animate-fade-in-down">
+        <div class="relative">
+            <img src="{{ url_for('static', filename='images/wealth-wave-logo.png') }}" 
+                 alt="Wealth Wave Logo" 
+                 class="w-48 h-48 object-contain mx-auto">
+            <div class="absolute inset-0 bg-blue-500 rounded-full opacity-10 animate-pulse"></div>
+        </div>
+        
+        <h1 class="text-5xl font-bold text-gray-900 mb-4">Welcome to Wealth Wave</h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
+            Your AI-Powered Financial Intelligence Platform for Smart Decision Making
+        </p>
+        
+        <!-- Features Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto mb-12">
+            <div class="bg-white p-6 rounded-lg shadow-lg transform hover:scale-105 transition-all duration-300">
+                <div class="text-4xl mb-4">🤖</div>
+                <h3 class="text-lg font-semibold mb-2">AI-Powered Insights</h3>
+                <p class="text-gray-600">Get intelligent recommendations based on your financial data</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg transform hover:scale-105 transition-all duration-300">
+                <div class="text-4xl mb-4">📊</div>
+                <h3 class="text-lg font-semibold mb-2">Real-time Analytics</h3>
+                <p class="text-gray-600">Track your financial performance with detailed analytics</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg transform hover:scale-105 transition-all duration-300">
+                <div class="text-4xl mb-4">🎯</div>
+                <h3 class="text-lg font-semibold mb-2">Smart Goals</h3>
+                <p class="text-gray-600">Set and achieve your financial goals with AI assistance</p>
+            </div>
+        </div>
+        
+        <!-- Get Started Button -->
+        <div class="flex justify-center">
+            <a href="{{ url_for('user_type_selection') }}" 
+               class="bg-blue-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-blue-700 transform hover:scale-105 transition-all duration-300 shadow-lg flex items-center space-x-2">
+                <span>Get Started</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="w-full bg-white py-12 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="animate-fade-in-up" style="animation-delay: 0.2s">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">10K+</div>
+                    <div class="text-gray-600">Active Users</div>
+                </div>
+                <div class="animate-fade-in-up" style="animation-delay: 0.4s">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">$1M+</div>
+                    <div class="text-gray-600">Assets Managed</div>
+                </div>
+                <div class="animate-fade-in-up" style="animation-delay: 0.6s">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">95%</div>
+                    <div class="text-gray-600">Accuracy Rate</div>
+                </div>
+                <div class="animate-fade-in-up" style="animation-delay: 0.8s">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">24/7</div>
+                    <div class="text-gray-600">AI Support</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    @keyframes fadeInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .animate-fade-in-down {
+        animation: fadeInDown 1s ease-out;
+    }
+
+    .animate-fade-in-up {
+        animation: fadeInUp 1s ease-out;
+    }
+</style>
+{% endblock %} 

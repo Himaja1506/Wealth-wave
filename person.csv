@@ -1,0 +1,101 @@
+Person ID,Month,Salary (₹),Rent (₹),Electricity Bill (₹),Water Bill (₹),Grocery (₹),Transportation (₹),Entertainment (₹),Healthcare (₹),Miscellaneous (₹),Total Expenses (₹),Savings (₹),User Savings Goal (₹),Suggested Changes,Savings Improvement Tips
+1,January,45795,13529,3432,603,10986,6799,9808,5748,4843,55748,-9953,0,Reduce entertainment & travel,Try a side gig
+2,February,30860,22262,4474,753,6841,3470,4974,5849,2469,51092,-20232,0,Reduce entertainment & travel,Use cashback & discounts
+3,March,133694,14268,2661,1750,18208,2580,4267,4709,1448,49891,83803,78892,Maintain current budget,Cut luxury expenses
+4,April,149879,17185,2153,1635,15647,8933,1825,7619,1880,56877,93002,89530,Maintain current budget,Try a side gig
+5,May,140268,11331,2076,1009,13716,9004,8668,9647,1487,56938,83330,76872,Maintain current budget,Cut luxury expenses
+6,June,106820,13571,2707,1996,11971,4294,6745,4072,2823,48179,58641,61754,Reduce entertainment & travel,Invest in SIPs
+7,July,84886,12208,3777,598,10625,5147,1412,7530,3081,44378,40508,42242,Reduce entertainment & travel,Refinance loans
+8,August,36265,10276,2695,652,7950,6249,8543,1504,4419,42288,-6023,0,Reduce entertainment & travel,Try a side gig
+9,September,112386,23446,2733,1413,12992,3679,8587,2214,3142,58206,54180,54992,Reduce entertainment & travel,Use cashback & discounts
+10,October,67194,21448,2439,1377,17323,5506,1728,2531,4143,56495,10699,15028,Reduce entertainment & travel,Invest in SIPs
+11,November,117498,21216,3294,837,9780,7092,8164,8576,2574,61533,55965,50804,Maintain current budget,Cut luxury expenses
+12,December,142727,13006,1835,1321,17307,9253,9867,1823,3201,57613,85114,77766,Maintain current budget,Reduce dining out
+13,January,74131,7568,4510,1686,7368,4744,6988,1928,1249,36041,38090,36313,Maintain current budget,Invest in SIPs
+14,February,90263,7027,1202,1456,17039,5356,3504,6029,1673,43286,46977,40663,Maintain current budget,Try a side gig
+15,March,46023,7695,4255,660,11655,6045,3967,1133,1437,36847,9176,6606,Maintain current budget,Cut luxury expenses
+16,April,71090,20422,1122,1300,13173,3243,3786,3105,3165,49316,21774,18818,Maintain current budget,Refinance loans
+17,May,97221,10258,1400,897,9495,7188,2122,4627,1770,37757,59464,59340,Maintain current budget,Invest in SIPs
+18,June,94820,11736,1766,1800,15893,5118,5079,7316,4962,53670,41150,40565,Maintain current budget,Try a side gig
+19,July,30769,5391,1293,1315,14163,7104,2571,2852,4377,39066,-8297,0,Reduce entertainment & travel,Use cashback & discounts
+20,August,89735,18986,3327,1915,11002,4141,6073,5910,1267,52621,37114,37337,Reduce entertainment & travel,Reduce dining out
+21,September,92955,17666,4908,1658,11614,7869,6104,5175,2984,57978,34977,36077,Reduce entertainment & travel,Cut luxury expenses
+22,October,94925,10892,3931,1718,14358,7053,3143,6348,2077,49520,45405,43728,Maintain current budget,Invest in SIPs
+23,November,97969,8561,4681,900,18403,5059,7806,7190,1235,53835,44134,35418,Maintain current budget,Invest in SIPs
+24,December,35311,11184,1197,1139,18121,6548,8357,2256,1388,50190,-14879,0,Reduce entertainment & travel,Refinance loans
+25,January,133355,24483,4029,1556,10919,7323,4440,4376,4037,61163,72192,62212,Maintain current budget,Refinance loans
+26,February,134724,13392,2930,1187,15966,4959,4766,6645,4805,54650,80074,78698,Maintain current budget,Use cashback & discounts
+27,March,113104,18067,4582,959,15174,4265,6644,4486,1762,55939,57165,61642,Reduce entertainment & travel,Reduce dining out
+28,April,83707,20265,3799,1454,5853,8617,3914,4584,2848,51334,32373,34980,Reduce entertainment & travel,Use cashback & discounts
+29,May,115305,24488,3191,969,9146,4479,5968,9053,3448,60742,54563,48254,Maintain current budget,Try a side gig
+30,June,58693,7454,1608,1898,16928,8484,6917,4330,1623,49242,9451,11858,Reduce entertainment & travel,Try a side gig
+31,July,101932,16837,4272,1545,8769,6646,9787,3703,3814,55373,46559,41399,Maintain current budget,Use cashback & discounts
+32,August,123016,19039,2147,1249,5574,3635,1728,9662,4374,47408,75608,67219,Maintain current budget,Reduce dining out
+33,September,136970,24115,1186,537,16453,7408,2365,9120,3966,65150,71820,66875,Maintain current budget,Use cashback & discounts
+34,October,55658,15965,4397,729,6148,9421,5492,8114,4278,54544,1114,0,Maintain current budget,Reduce dining out
+35,November,114478,14762,3511,1888,11293,3757,1698,2353,2252,41514,72964,70724,Maintain current budget,Reduce dining out
+36,December,48431,10056,4420,1062,11457,6452,8186,6063,3900,51596,-3165,0,Reduce entertainment & travel,Cut luxury expenses
+37,January,32747,19948,2794,937,19905,4070,1395,9549,4981,63579,-30832,0,Reduce entertainment & travel,Reduce dining out
+38,February,89150,13110,1659,1806,12509,7881,8400,8575,1577,55517,33633,32443,Maintain current budget,Refinance loans
+39,March,95725,18773,3811,526,19640,8665,9082,1667,3122,65286,30439,30199,Maintain current budget,Reduce dining out
+40,April,114654,22412,4002,725,14907,7877,5171,5468,1434,61996,52658,47205,Maintain current budget,Reduce dining out
+41,May,65773,5502,2955,1800,9777,9267,5360,7819,3150,45630,20143,14665,Maintain current budget,Reduce dining out
+42,June,149346,11910,3450,1297,18125,4849,3502,4719,4493,52345,97001,88634,Maintain current budget,Try a side gig
+43,July,97435,17685,2369,783,8854,5251,1717,3745,4775,45179,52256,50763,Maintain current budget,Refinance loans
+44,August,86886,5206,2986,1378,18365,9390,3782,8483,1763,51353,35533,28139,Maintain current budget,Refinance loans
+45,September,96803,22868,2534,1459,7491,8905,5946,1539,3785,54527,42276,44398,Reduce entertainment & travel,Use cashback & discounts
+46,October,61551,20934,1146,952,15852,5730,6486,5964,3853,60917,634,1491,Reduce entertainment & travel,Cut luxury expenses
+47,November,146216,22247,4219,1519,19599,4489,9335,5835,2329,69572,76644,78000,Reduce entertainment & travel,Reduce dining out
+48,December,41394,24174,3911,1315,8124,3631,5980,4775,3145,55055,-13661,0,Reduce entertainment & travel,Invest in SIPs
+49,January,99092,13755,2734,1158,10691,4816,8266,7042,4921,53383,45709,37372,Maintain current budget,Cut luxury expenses
+50,February,33890,17383,2843,1046,8051,3015,5491,8102,3845,49776,-15886,0,Reduce entertainment & travel,Cut luxury expenses
+51,March,71606,23141,1488,1715,5004,3348,8192,8312,2358,53558,18048,12801,Maintain current budget,Refinance loans
+52,April,126276,19820,3976,1572,10222,6611,6588,6320,3906,59015,67261,59349,Maintain current budget,Cut luxury expenses
+53,May,110038,12574,2959,516,10315,5087,8651,7132,3482,50716,59322,50144,Maintain current budget,Reduce dining out
+54,June,117313,11374,2663,1695,9869,4839,4636,8891,1446,45413,71900,75624,Reduce entertainment & travel,Reduce dining out
+55,July,40627,6678,3598,1743,5876,2335,2167,3779,3017,29193,11434,10623,Maintain current budget,Try a side gig
+56,August,38792,24626,3385,657,14183,7878,2062,1924,2331,57046,-18254,0,Reduce entertainment & travel,Reduce dining out
+57,September,138859,6059,3919,976,12027,8401,3156,2581,1248,38367,100492,105190,Reduce entertainment & travel,Reduce dining out
+58,October,138557,21198,1640,1569,9142,6592,8860,8714,1165,58880,79677,84039,Reduce entertainment & travel,Refinance loans
+59,November,103969,14914,2802,1896,11966,2895,6161,4324,4552,49510,54459,59404,Reduce entertainment & travel,Reduce dining out
+60,December,73001,24541,3520,1017,12079,8303,6305,6713,4031,66509,6492,0,Maintain current budget,Try a side gig
+61,January,106552,15817,2969,598,12987,5546,7541,8026,2358,55842,50710,46993,Maintain current budget,Invest in SIPs
+62,February,53897,15921,3198,1560,11799,2851,5729,1255,2019,44332,9565,1804,Maintain current budget,Refinance loans
+63,March,98148,14789,2438,779,17556,3687,8330,5804,1541,54924,43224,35909,Maintain current budget,Invest in SIPs
+64,April,53483,21312,4369,1872,9465,3931,6334,2838,1758,51879,1604,0,Maintain current budget,Refinance loans
+65,May,78555,16252,2634,996,5635,8833,9924,1009,4177,49460,29095,31970,Reduce entertainment & travel,Use cashback & discounts
+66,June,47159,7693,1262,801,18417,5746,5330,3871,4634,47754,-595,0,Reduce entertainment & travel,Cut luxury expenses
+67,July,140510,18931,2787,680,6693,4427,9010,9989,3128,55645,84865,89501,Reduce entertainment & travel,Use cashback & discounts
+68,August,136530,8627,3191,1106,14874,3568,7801,8409,3180,50756,85774,83965,Maintain current budget,Reduce dining out
+69,September,110077,21157,3393,1622,9752,6000,5846,8418,1796,57984,52093,52472,Reduce entertainment & travel,Invest in SIPs
+70,October,65920,15173,1623,1199,13311,7052,7731,6124,3947,56160,9760,1137,Maintain current budget,Reduce dining out
+71,November,122067,23047,2016,1492,5830,4738,8241,2015,1137,48516,73551,65381,Maintain current budget,Cut luxury expenses
+72,December,97121,15230,4643,1639,19098,5498,1953,3193,3231,54485,42636,42510,Maintain current budget,Refinance loans
+73,January,99479,20707,1880,690,16867,7732,3539,9415,4472,65302,34177,34055,Maintain current budget,Cut luxury expenses
+74,February,119475,16494,3049,752,10177,7387,8056,8449,2353,56717,62758,66112,Reduce entertainment & travel,Try a side gig
+75,March,49457,6306,3944,1480,19262,9744,2542,5158,3832,52268,-2811,1271,Reduce entertainment & travel,Cut luxury expenses
+76,April,96557,11776,2327,1427,14561,7536,6293,4925,4579,53424,43133,45336,Reduce entertainment & travel,Try a side gig
+77,May,107189,14474,3301,1684,13932,7287,2191,7970,2875,53714,53475,51969,Maintain current budget,Cut luxury expenses
+78,June,139109,12526,4723,1779,13308,5913,7313,7938,4031,57531,81578,80708,Maintain current budget,Try a side gig
+79,July,108953,10530,1452,1846,10949,3066,7938,5784,1068,42633,66320,69789,Reduce entertainment & travel,Invest in SIPs
+80,August,82995,8748,4108,627,7838,9723,3681,5000,3593,43318,39677,36505,Maintain current budget,Reduce dining out
+81,September,70757,18545,2183,517,6150,6380,2540,2633,4845,43793,26964,28619,Reduce entertainment & travel,Reduce dining out
+82,October,39692,5663,4062,1065,12560,4444,7172,8266,3100,46332,-6640,0,Reduce entertainment & travel,Use cashback & discounts
+83,November,75758,6998,3056,1069,6931,6107,6541,9702,2473,42877,32881,30932,Maintain current budget,Reduce dining out
+84,December,102409,12994,4304,1846,14204,7726,2365,1384,1204,46027,56382,54500,Maintain current budget,Refinance loans
+85,January,101211,22879,4170,1185,6664,5373,9691,1404,3173,54539,46672,49766,Reduce entertainment & travel,Cut luxury expenses
+86,February,95697,8304,2682,1125,6081,5969,9702,9175,4818,47856,47841,49755,Reduce entertainment & travel,Use cashback & discounts
+87,March,67065,23237,3863,1811,17921,9420,8494,3000,1042,68788,-1723,0,Reduce entertainment & travel,Refinance loans
+88,April,122093,18808,3255,1353,5512,4546,5312,6989,4823,50598,71495,68343,Maintain current budget,Refinance loans
+89,May,129299,11585,2154,1461,16041,2753,2324,2460,2906,41684,87615,86865,Maintain current budget,Try a side gig
+90,June,62606,22675,1403,654,18407,4082,4141,8190,3158,62710,-104,0,Reduce entertainment & travel,Reduce dining out
+91,July,41534,24965,3199,989,12805,4774,8419,8140,1760,65051,-23517,0,Reduce entertainment & travel,Invest in SIPs
+92,August,124663,16649,3101,1909,10237,4896,4486,4636,4734,50648,74015,70110,Maintain current budget,Invest in SIPs
+93,September,70397,6636,4191,1284,5559,6185,2810,5809,4254,36728,33669,37607,Reduce entertainment & travel,Use cashback & discounts
+94,October,121387,22082,2696,1627,8672,2775,7588,5178,3895,54513,66874,69898,Reduce entertainment & travel,Invest in SIPs
+95,November,31016,9737,4991,1916,17775,8748,3923,8245,3142,58477,-27461,0,Reduce entertainment & travel,Cut luxury expenses
+96,December,119789,19555,1627,745,12404,9113,6301,7600,2994,60339,59450,50908,Maintain current budget,Invest in SIPs
+97,January,85591,18877,1586,1699,18184,3625,5186,6997,4445,60599,24992,23763,Maintain current budget,Use cashback & discounts
+98,February,119812,5854,2648,1562,8343,5069,9905,3048,2935,39364,80448,77807,Maintain current budget,Invest in SIPs
+99,March,53247,10855,2443,1258,18500,2417,6977,5780,4591,52821,426,5301,Reduce entertainment & travel,Cut luxury expenses
+100,April,54300,12392,2445,1037,9070,2114,5268,1716,1899,35941,18359,18727,Reduce entertainment & travel,Try a side gig

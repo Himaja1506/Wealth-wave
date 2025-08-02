@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8">
+    <h1 class="text-3xl font-bold mb-8">{{ get_text('company_dashboard') }}</h1>
+
+    <!-- Key Metrics -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+        <div class="bg-white rounded-lg shadow p-6">
+            <h3 class="text-lg font-semibold mb-2">{{ get_text('total_revenue') }}</h3>
+            <p class="text-3xl font-bold text-green-600">${{ "{:,.2f}".format(company_data.total_revenue) }}</p>
+            <p class="text-sm text-gray-500">{{ get_text('growth') }}: {{ company_data.revenue_growth }}%</p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6">
+            <h3 class="text-lg font-semibold mb-2">{{ get_text('net_profit') }}</h3>
+            <p class="text-3xl font-bold text-blue-600">${{ "{:,.2f}".format(company_data.net_profit) }}</p>
+            <p class="text-sm text-gray-500">{{ get_text('margin') }}: {{ company_data.profit_margin }}%</p>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6">
+            <h3 class="text-lg font-semibold mb-2">{{ get_text('satisfaction_scores') }}</h3>
+            <div class="flex justify-between">
+                <div>
+                    <p class="text-sm text-gray-500">{{ get_text('employee') }}</p>
+                    <p class="text-xl font-bold text-purple-600">{{ company_data.employee_satisfaction }}%</p>
+                </div>
+                <div>
+                    <p class="text-sm text-gray-500">{{ get_text('customer') }}</p>
+                    <p class="text-xl font-bold text-purple-600">{{ company_data.customer_satisfaction }}%</p>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white rounded-lg shadow p-6">
+            <h3 class="text-lg font-semibold mb-2">{{ get_text('resource_utilization') }}</h3>
+            <p class="text-3xl font-bold text-orange-600">{{ company_data.resource_utilization }}%</p>
+        </div>
+    </div>
+
+    <!-- Department Performance -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+        <div class="bg-white rounded-lg shadow p-6">
+            <h3 class="text-xl font-semibold mb-4">{{ get_text('department_performance') }}</h3>
+            <div class="space-y-4">
+                {% for dept in company_data.departments %}
+                <div class="border-b pb-3">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="font-medium">{{ dept.name }}</span>
+                        <span class="text-sm font-bold {% if dept.performance >= 80 %}text-green-600{% elif dept.performance >= 60 %}text-yellow-600{% else %}text-red-600{% endif %}">
+                            {{ dept.performance }}%
+                        </span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-2">
+                        <!-- <div class="bg-blue-600 h-2 rounded-full" style="width: {{ dept.performance }}%;"></div> -->
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Recommendations -->
+        <div class="bg-white rounded-lg shadow p-6">
+            <h3 class="text-xl font-semibold mb-4">{{ get_text('recommendations') }}</h3>
+            <div class="space-y-4">
+                {% for rec in recommendations %}
+                <div class="border-l-4 {% if rec.priority == 'high' %}border-red-500{% else %}border-yellow-500{% endif %} pl-4 py-2">
+                    <p class="font-medium mb-1">{{ rec.message }}</p>
+                    <p class="text-sm text-gray-500">{{ get_text('recommended_action') }}: {{ rec.action }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Financial Transactions -->
+    <div class="bg-white rounded-lg shadow p-6">
+        <h3 class="text-xl font-semibold mb-4">{{ get_text('recent_transactions') }}</h3>
+        <div class="overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead>
+                    <tr>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">{{ get_text('date') }}</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">{{ get_text('category') }}</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">{{ get_text('description') }}</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">{{ get_text('amount') }}</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200">
+                    {% for transaction in transactions %}
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">{{ transaction.date.strftime('%Y-%m-%d') }}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">{{ transaction.category }}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">{{ transaction.description }}</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm {% if transaction.transaction_type == 'income' %}text-green-600{% else %}text-red-600{% endif %}">
+                            {{ "${:,.2f}".format(transaction.amount) }}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %} 

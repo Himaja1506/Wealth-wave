@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="min-h-screen bg-gradient-to-b from-blue-50 to-white py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-12 animate-fade-in-down">
+            <h2 class="text-3xl font-extrabold text-gray-900">Choose Your Account Type</h2>
+            <p class="mt-2 text-lg text-gray-600">Select the dashboard that best suits your needs</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Farmer Dashboard -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.2s">
+                <div class="p-6">
+                    <div class="text-4xl mb-4">🌾</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">{{ get_text('farmer_dashboard') }}</h3>
+                    <p class="text-gray-600 mb-4">{{ get_text('farmer_desc') }}</p>
+                    <ul class="text-sm text-gray-500 mb-4 space-y-2">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('crop_analytics') }}
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('weather_insights') }}
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('market_prices') }}
+                        </li>
+                    </ul>
+                    <a href="{{ url_for('login', user_type='farmer') }}" 
+                       class="block w-full bg-green-600 text-white text-center px-4 py-2 rounded-md hover:bg-green-700 transition-colors duration-200">
+                        Access Dashboard
+                    </a>
+                </div>
+            </div>
+
+            <!-- Individual Dashboard -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.4s">
+                <div class="p-6">
+                    <div class="text-4xl mb-4">👤</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">{{ get_text('individual_dashboard') }}</h3>
+                    <p class="text-gray-600 mb-4">{{ get_text('individual_desc') }}</p>
+                    <ul class="text-sm text-gray-500 mb-4 space-y-2">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('expense_tracking') }}
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('budget_planning') }}
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('investment_goals') }}
+                        </li>
+                    </ul>
+                    <a href="{{ url_for('login', user_type='individual') }}" 
+                       class="block w-full bg-blue-600 text-white text-center px-4 py-2 rounded-md hover:bg-blue-700 transition-colors duration-200">
+                        Access Dashboard
+                    </a>
+                </div>
+            </div>
+
+            <!-- Company Dashboard -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-all duration-300 animate-fade-in-up" style="animation-delay: 0.6s">
+                <div class="p-6">
+                    <div class="text-4xl mb-4">🏢</div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-2">{{ get_text('company_dashboard') }}</h3>
+                    <p class="text-gray-600 mb-4">{{ get_text('company_desc') }}</p>
+                    <ul class="text-sm text-gray-500 mb-4 space-y-2">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('business_analytics') }}
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('financial_reports') }}
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            {{ get_text('team_management') }}
+                        </li>
+                    </ul>
+                    <a href="{{ url_for('login', user_type='company') }}" 
+                       class="block w-full bg-purple-600 text-white text-center px-4 py-2 rounded-md hover:bg-purple-700 transition-colors duration-200">
+                        Access Dashboard
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    @keyframes fadeInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .animate-fade-in-down {
+        animation: fadeInDown 1s ease-out;
+    }
+
+    .animate-fade-in-up {
+        animation: fadeInUp 1s ease-out;
+    }
+</style>
+{% endblock %} 

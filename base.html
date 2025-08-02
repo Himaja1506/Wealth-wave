@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="{{ session.get('lang', 'en') }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Fintech Hackathon{% endblock %}</title>
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/wealth-wave-logo.png') }}">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3B82F6;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-8 w-auto" src="{{ url_for('static', filename='images/wealth-wave-logo.png') }}" alt="Wealth Wave">
+                        <span class="ml-2 text-xl font-bold text-gray-900">Wealth Wave</span>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    {% if current_user.is_authenticated %}
+                        <div class="ml-4 flex items-center md:ml-6">
+                            <a href="{{ url_for('dashboard') }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">{{ get_text('dashboard') }}</a>
+                            <a href="{{ url_for('logout') }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">{{ get_text('logout') }}</a>
+                        </div>
+                    {% else %}
+                        <div class="ml-4 flex items-center md:ml-6">
+                            <a href="{{ url_for('login', user_type='farmer') }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">{{ get_text('farmer_login') }}</a>
+                            <a href="{{ url_for('login', user_type='individual') }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">{{ get_text('individual_login') }}</a>
+                            <a href="{{ url_for('login', user_type='company') }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">{{ get_text('company_login') }}</a>
+                        </div>
+                    {% endif %}
+                    <!-- Language Switcher -->
+                    <div class="ml-4 relative">
+                        <div class="flex items-center space-x-2">
+                            <a href="{{ url_for('set_language', lang='en') }}" class="text-sm font-medium {% if session.get('lang', 'en') == 'en' %}text-blue-600{% else %}text-gray-500{% endif %} hover:text-blue-500">EN</a>
+                            <span class="text-gray-300">|</span>
+                            <a href="{{ url_for('set_language', lang='te') }}" class="text-sm font-medium {% if session.get('lang') == 'te' %}text-blue-600{% else %}text-gray-500{% endif %} hover:text-blue-500">తెలుగు</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-16">
+        <div class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <div class="mb-4 p-4 rounded-md {% if category == 'success' %}bg-green-100 text-green-700{% else %}bg-red-100 text-red-700{% endif %} animate-fade-in">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+            
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <footer class="bg-white shadow-lg mt-8">
+        <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="text-gray-600">
+                    <p>&copy; 2024 Wealth Wave. {{ get_text('all_rights_reserved') }}</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-500 hover:text-gray-700">{{ get_text('privacy_policy') }}</a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700">{{ get_text('terms_of_service') }}</a>
+                    <a href="#" class="text-gray-500 hover:text-gray-700">{{ get_text('contact_us') }}</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.3s ease-out;
+        }
+    </style>
+</body>
+</html> 
